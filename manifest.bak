@@ -12,7 +12,7 @@
   <value name="listACL">Default</value>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">1</value>
+  <value name="build">2</value>
   <value name="description">wM package to facilitate communication between wM and Apptio</value>
   <value name="created_date">31-03-2026 10:38:39 CEST</value>
   <array name="extendedProperties" type="record" depth="1">

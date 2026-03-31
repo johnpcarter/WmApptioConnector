@@ -6,4 +6,5 @@
   <value name="node_nsName">wm.apptio.pub</value>
   <value name="node_pkg">WmApptioConnector</value>
   <value name="is_public">false</value>
+  <value name="encodeutf8">true</value>
 </Values>
